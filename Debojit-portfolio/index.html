@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Debojit Sarkar, UI/UX designer</title>
+<meta name="claude:search" content="Portfolio website of UI/UX designer Debojit Sarkar. Responsive, with desktop, tablet and phone layouts. Four screens: intro, about me, projects, resume and certification. White ground, light grey panels, script headings and illustrated portraits. The intro types itself out and the screens below rise in with a jiggle. Visitors open case studies for Medifalcon Diagnostics, Fabriq, Study Monster and a dashboard, read his story as a flip-through comic book, and find contact links.">
+<style>
+@font-face{font-family:Italianno;src:url(fonts/italianno-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--ink:#000;--soft:#404040;--mute:#5e5e5e;--line:#333;--panel:#ebebeb;--night:#1e1e1e;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);color-scheme:light;font:400 18px/23px "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img,svg{display:block}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:2px solid #6b3f6b;outline-offset:4px;border-radius:6px}
+/* A screen is 1440 x 1024: 200 side margins leave a 1040 stage. Coordinates below are the Figma ones minus 200 on x. */
+.screen{position:relative;height:1024px;overflow-x:clip}
+.stage{position:relative;width:1040px;height:100%;margin:0 auto}
+.stage>*{position:absolute}
+h1,h2{font:400 64px/80px Italianno,cursive;color:var(--soft);white-space:nowrap}
+.ar{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.35;transition:transform .3s var(--ease)}
+.go{display:inline-flex;align-items:center;white-space:nowrap}
+a:hover>.ar.ne,button:hover>.ar.ne{transform:translate(2px,-2px)}
+a:hover>.ar.dn,button:hover>.ar.dn{transform:translateY(3px)}
+a:hover>.ar.rt,button:hover>.ar.rt{transform:translateX(4px)}
+.more{right:12px;top:894px;gap:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="ne" viewBox="0 0 12 12"><path d="M1.5 10.5 10 2M3 1.8h7.2V9"/></symbol>
+ <symbol id="dn" viewBox="0 0 12 12"><path d="M6 .5v10.6M1 6.2l5 5 5-5"/></symbol>
+ <symbol id="rt" viewBox="0 0 12 12"><path d="M.5 6h10.6M6.2 1l5 5-5 5"/></symbol>
+</svg>
+
+<!-- ============ 1. Debojit Sarkar ============ -->
+<style>
+#home h1{left:0;top:86px}
+#home nav{right:3px;top:115.5px;display:flex;gap:36px}
+#home nav a{gap:7px;letter-spacing:-.022em}#home nav .ar{width:11px;height:11px}
+.tag{right:336px;top:274px;color:#666;letter-spacing:.018em}
+.panel{left:0;top:297px;width:1040px;height:342px;border-radius:18px;background:var(--panel)}
+.iam{left:50px;top:347px}
+.lead{left:50px;top:468px;width:520px;color:var(--mute)}.lead span{color:var(--soft)}.lead b{font-weight:400;color:#000}
+.face{left:531px;top:225px;width:569px;height:414px;overflow:hidden;pointer-events:none}
+.face img{width:569px;height:414px}
+.social{left:0;top:688px;display:flex;gap:12px;color:var(--line)}
+.social a{transition:transform .3s var(--ease)}.social a:hover{transform:translateY(-4px)}
+.social svg.m{display:none}.social svg{height:50px;fill:none;stroke:currentColor}
+.cta{right:0;top:688px;display:flex;gap:16px}
+.cta a{height:50px;padding:0 20px 2px 16px;gap:15px;border-radius:8px;background:var(--panel);letter-spacing:-.022em;transition:background .25s,color .25s}
+.cta .ar{width:11px;height:11px}
+.cta a:hover{background:var(--night);color:#fff}
+</style>
+<section class="screen" id="home" aria-label="Debojit Sarkar">
+ <div class="stage">
+  <h1>Debojit Sarkar</h1>
+  <nav aria-label="Main">
+   <a class="go" href="#about">About<svg class="ar ne"><use href="#ne"/></svg></a>
+   <a class="go" href="#resume">Resume<svg class="ar ne"><use href="#ne"/></svg></a>
+   <a class="go" href="#certification">Certification<svg class="ar ne"><use href="#ne"/></svg></a>
+  </nav>
+  <div class="panel"></div>
+  <p class="tag">I BUILD FRICTIONLESS DESIGNS</p>
+  <p class="iam">I am Debojit.</p>
+  <p class="lead"><span>I love designs &amp; systems designed for a reason.</span> <b>From rural fields to urban customer support queries.</b> I’ve watched real people wrestle with real digital constraints and found my real strength in strategic UI/UX design that strips away friction down to the last pixel.</p>
+  <div class="face"><img src="img/portrait.webp" alt="Illustrated portrait of Debojit in a denim jacket and white hoodie" width="1470" height="1070"></div>
+  <div class="social">
+   <a href="https://www.linkedin.com/in/debojit-sarkar-productdevelopment" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 50 50" width="50"><rect x=".7" y=".7" width="48.6" height="48.6" rx="5" stroke-width="1.4"/><g stroke-width="1.1"><circle cx="13.4" cy="12.6" r="4.2"/><path d="M9.6 18.6h7.6v20.2H9.6zM20.7 18.6h7.2v2.8c1.2-2 3.4-3.2 6.2-3.2 5.6 0 7.8 3.4 7.8 9.4v11.2h-7.3V28.6c0-3-.8-4.8-3.1-4.8-2.4 0-3.5 1.7-3.5 4.7v10.3h-7.3z"/></g></svg></a>
+   <a href="https://www.behance.net/debojitsarkar7" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 50 50" width="50"><rect x=".7" y=".7" width="48.6" height="48.6" rx="6" stroke-width="1.4"/><g fill="currentColor" stroke="none"><path fill-rule="evenodd" d="M10 16h8.6c4 0 6.2 1.6 6.2 4.7 0 1.9-.9 3.2-2.6 4 2.4.7 3.5 2.3 3.5 4.7 0 3.3-2.4 5.2-6.6 5.2H10zm4 3.2v4.2h3.9c1.9 0 2.8-.7 2.8-2.1s-.9-2.1-2.8-2.1zm0 7.2v5h4.2c2.2 0 3.2-.8 3.2-2.5s-1-2.5-3.2-2.5z"/><path fill-rule="evenodd" d="M33.3 21.3c4.2 0 6.6 2.7 6.6 7.6H30.5c.1 2 1.200 3.100 3 3.100 1.300 0 2.200-.6 2.600-1.600h3.600c-.7 2.900-3 4.500-6.300 4.500-4.200 0-6.700-2.500-6.700-6.700 0-4.100 2.600-6.900 6.600-6.900zm-2.700 5.300h5.400c-.2-1.700-1.100-2.500-2.700-2.500-1.500 0-2.400.8-2.700 2.500zM29.600 17.800h7.400v1.700h-7.400z"/></g></svg></a>
+   <a href="mailto:debojitsarkarms@gmail.com" data-say="debojitsarkarms@gmail.com" aria-label="Email debojitsarkarms@gmail.com"><svg class="d" viewBox="0 0 50 50" width="50" stroke-width="2"><circle cx="25" cy="25" r="24"/><rect x="11.500" y="16" width="27" height="19" rx="1.500"/><path d="m12.500 17 12.500 10 12.500-10"/></svg><svg class="m" viewBox="0 0 32 22" width="32" stroke-width="1.6"><rect x="1" y="1" width="30" height="20" rx="1.8"/><path d="m2 2 14 10.500L30 2"/></svg></a>
+   <a href="tel:7005589437" data-say="7005589437" aria-label="Phone 7005589437" style="padding:0 8px"><svg viewBox="0 0 28 50" width="28" stroke-width="2.400"><rect x="1.200" y="1.200" width="25.600" height="47.600" rx="4.500"/><path d="M9.500 5.800h9"/><circle cx="14" cy="43.200" r="2.200" fill="currentColor" stroke="none"/></svg></a>
+  </div>
+  <div class="cta">
+   <a class="go" href="#projects">View my Projects<svg class="ar ne"><use href="#ne"/></svg></a>
+   <a class="go" href="#about">View my Journey<svg class="ar ne"><use href="#ne"/></svg></a>
+  </div>
+  <a class="more go" href="#about">Scroll for more<svg class="ar dn"><use href="#dn"/></svg></a>
+ </div>
+</section>
+
+<!-- ============ 2. About me ============ -->
+<style>
+#about h2{left:3px;top:86px}
+.bio{left:0;top:201px;width:1040px;height:369px;border-radius:18px;background:var(--panel)}
+.words{left:28px;top:272px;width:735px;font-size:16px;line-height:20px;color:var(--soft)}
+.words p+p{margin-top:20px}
+.glimpse{left:510px;top:517px;gap:13px;font-size:16px;padding:0}.glimpse .ar{width:15px;height:15px}
+.comic{left:768px;top:177px;width:302px;padding:0;transition:transform .5s var(--ease)}
+.comic img{width:302px;height:418px}
+.comic:hover,.glimpse:hover~.comic{transform:rotate(-3deg) translateY(-8px)}
+.lbl{top:655px;font-size:16px;line-height:20px}
+.tools{left:0;top:691px;display:flex;padding:0;list-style:none;gap:10px}
+.tools img{height:39px;width:auto;transition:transform .3s var(--ease)}.tools li:hover img{transform:translateY(-4px)}
+.ticker{left:195px;top:687px;width:845px;height:46px;overflow:hidden;background:var(--panel);color:var(--mute);font-size:16px;font-weight:600;letter-spacing:.034em;line-height:46px;white-space:nowrap;
+ -webkit-mask:linear-gradient(90deg,transparent,#000 40px calc(100% - 40px),transparent);mask:linear-gradient(90deg,transparent,#000 40px calc(100% - 40px),transparent)}
+.ticker div{display:inline-block;padding-left:4px;animation:run 28s linear infinite}.ticker:hover div{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker{overflow-x:auto}}
+</style>
+<section class="screen" id="about" aria-labelledby="h-about">
+ <div class="stage">
+  <h2 id="h-about">About me</h2>
+  <div class="bio"></div>
+  <div class="words">
+   <p>I am a UI/UX designer with a background as an agronomist and customer experience executive.</p>
+   <p>This unique journey gives me a deep, first-hand understanding of human psychology across diverse demographics, from tech-savvy urban professionals to rural communities with varying digital literacy.</p>
+   <p>I create fresh, new designs while preserving universal structures users already know and trust. The goal is to build digital experiences that are inclusive, accessible, and intuitive for everyone, regardless of digital background.</p>
+  </div>
+  <a class="glimpse go" href="#journey">Take a glimpse at my journey<svg class="ar rt"><use href="#rt"/></svg></a>
+  <a class="comic" href="#journey" aria-label="Open my journey comic book"><img src="img/journey-cover.webp" alt="Comic cover titled Didn’t know the word for it: from Bomdila’s hills and agroforestry fields to customer queues, and finally UI/UX" width="604" height="835"></a>
+  <p class="lbl" id="l-tools" style="left:0">Tools I play with:</p>
+  <ul class="tools" aria-labelledby="l-tools">
+   <li><img src="img/tool-figma.png" alt="Figma" title="Figma"></li>
+   <li><img src="img/tool-illustrator.png" alt="Adobe Illustrator" title="Adobe Illustrator"></li>
+   <li><img src="img/tool-gemini.png" alt="Gemini" title="Gemini"></li>
+   <li><img src="img/tool-claude.png" alt="Claude" title="Claude"></li>
+  </ul>
+  <p class="lbl" style="left:195px">Skills:</p>
+  <div class="ticker"><div><span>WIREFRAMING – PROTOTYPING – MICRO-INTERACTIONS – INFORMATION ARCHITECTURE – STORYTELLING – USABILITY TESTING – USER RESEARCH –&nbsp;</span><span aria-hidden="true">WIREFRAMING – PROTOTYPING – MICRO-INTERACTIONS – INFORMATION ARCHITECTURE – STORYTELLING – USABILITY TESTING – USER RESEARCH –&nbsp;</span></div></div>
+  <a class="more go" href="#projects">Scroll for more<svg class="ar dn"><use href="#dn"/></svg></a>
+ </div>
+</section>
+
+<!-- ============ 3. Projects ============ -->
+<style>
+#projects h2{left:0;top:86px}
+.card{overflow:hidden;border-radius:18px;background-size:100% 100%;color:#fff;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px -14px rgba(0,0,0,.35)}
+.card>*{position:absolute}.card h3{font-size:18px;line-height:23px;font-weight:600;white-space:nowrap}
+.card em{font-style:normal;white-space:nowrap;text-decoration:underline transparent;text-underline-offset:5px;transition:text-decoration-color .25s}.card:hover em{text-decoration-color:currentColor}
+.medi{left:0;top:181px;width:715px;height:356px;background-image:url(img/card-medifalcon.webp)}
+.medi h3{left:140px;top:42px}.medi em{left:472px;top:42px;font-weight:500}.medi p{left:140px;top:84px;width:440px}
+.dash{left:0;top:552px;width:379px;height:292px;background-image:url(img/card-dashboard.webp)}
+.fab{left:400px;top:552px;width:315px;height:292px;background-image:url(img/card-fabriq.webp)}
+.fab h3{left:23px;top:26px}.fab em{left:194px;top:26px}.fab p{left:23px;top:60px;width:285px;font-size:16px;line-height:20px}
+.study{left:740px;top:181px;width:300px;height:663px;background-image:url(img/card-study.webp);color:var(--soft)}
+.study h3{left:17px;top:55px}.study p{left:17px;top:86px;width:262px}.study em{left:17px;top:180px;font-weight:600}
+</style>
+<section class="screen" id="projects" aria-labelledby="h-projects">
+ <div class="stage">
+  <h2 id="h-projects">Projects</h2>
+  <a class="card medi" href="#case-medifalcon"><h3>MEDIFALCON DIAGNOSTICS</h3><em>Case study</em><p>Redesigning a diagnostic website for a clearer and more intuitive healthcare experience.</p></a>
+  <a class="card study" href="#case-study-monster"><h3>STUDY MONSTER</h3><p>AI-powered study guide for students. A friend that guides you to achieve your goals.</p><em>Case study</em></a>
+  <a class="card dash" href="#case-dashboard" aria-label="Dashboard for a tailor shop, open project"></a>
+  <a class="card fab" href="#case-fabriq"><h3>FABRIQ</h3><em>Case study</em><p>A platform where local laundries can digitise their business.<br> Users can also find the best service in their area.</p></a>
+  <a class="more go" href="#resume">Scroll for more<svg class="ar dn"><use href="#dn"/></svg></a>
+ </div>
+</section>
+
+<!-- ============ 4. Resume & Certification ============ -->
+<style>
+#resume h2{left:0;top:86px}
+#certification{position:absolute;top:0}
+.folder{width:510px;height:337px;top:190px}
+.folder>*{position:absolute}
+.sheet{background:#fff;border:1px solid #e6e6e6;border-radius:6px;box-shadow:3px 3px 4px rgba(0,0,0,.25);transition:transform .5s var(--ease)}
+.folder:hover .front,.folder:focus-within .front{transform:translateY(-16px)}
+.folder:hover .back,.folder:focus-within .back{transform:rotate(var(--r)) translate(8px,-10px)}
+.back{transform:rotate(var(--r))}
+.pocket{left:0;top:23px;width:510px;height:312px;background:rgba(0,0,0,.15);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
+ clip-path:polygon(0.00% 16.67%,8.04% 0.00%,33.92% 0.00%,41.18% 16.67%,98.43% 16.67%,99.03% 16.86%,99.54% 17.42%,99.88% 18.25%,100.00% 19.23%,100.00% 97.44%,99.88% 98.42%,99.54% 99.25%,99.03% 99.80%,98.43% 100.00%,1.57% 100.00%,0.97% 99.80%,0.46% 99.25%,0.12% 98.42%,0.00% 97.44%)}
+.act{display:flex;gap:12px;top:261px}.ct .act{top:259px}
+.act a{height:49px;padding:0 24px;gap:14px;border-radius:12px;background:#fff;letter-spacing:.022em;box-shadow:2px 2px 2px rgba(0,0,0,.25);transition:transform .25s var(--ease),box-shadow .25s}
+.act a:hover{transform:translateY(-2px);box-shadow:3px 5px 6px rgba(0,0,0,.25)}
+.cv .front{left:206px;top:1px;width:199px;height:282px}
+.cv .back{--r:8deg;left:222px;top:14px;width:199px;height:290px}
+.cv .front i{position:absolute;left:18px;background:#6197ff}
+.cv .front i:nth-child(1){top:22px;width:112px;height:24px}.cv .front i:nth-child(2){top:55px;width:138px;height:12px}
+.cv .front i:nth-child(3){top:88px;width:160px;height:172px;background:repeating-linear-gradient(#b9b9b9 0 9px,#d2d2d2 9px 11px)}
+.cv .back i{position:absolute;left:20px;top:20px;width:160px;height:36px;background:repeating-linear-gradient(#333 0 4px,transparent 4px 13px)}
+.ct .sheet img{width:100%;height:100%}.ct .sheet{border-radius:18px;width:377px;height:262px;overflow:hidden;background:#fffdfa;border-color:#e9e2d8}
+.ct .front{left:78px;top:-3px}.ct .back{--r:5deg;left:97px;top:17px}
+.links{right:12px;bottom:280px;display:flex;gap:33px;font-size:16px;line-height:20px;font-weight:600;color:var(--night)}
+.links a{gap:7px;position:relative}.links a::after{content:"";position:absolute;inset:-12px -8px}
+footer{position:absolute;inset:752px 0 0;background:var(--night)}
+.me{left:-2px;top:558px;width:136px}.me img{width:136px;height:394px;filter:drop-shadow(12.5px 0 0 rgba(0,0,0,.15))}
+.ty{left:384px;top:832px;font:400 96px/112px Italianno,cursive;color:#ebebeb;white-space:nowrap}
+.bye{left:591px;top:921px;font-size:16px;line-height:20px;font-weight:600;color:#fff;white-space:nowrap;letter-spacing:.025em}
+</style>
+<section class="screen" id="resume" aria-labelledby="h-resume">
+ <span id="certification"></span>
+ <footer></footer>
+ <div class="stage">
+  <h2 id="h-resume">Resume &amp; Certification</h2>
+  <div class="folder cv" style="left:1px">
+   <div class="sheet back"><i></i></div><div class="sheet front"><i></i><i></i><i></i></div><div class="pocket"></div>
+   <div class="act" style="left:46px"><a class="go" data-file="resume">View Resume</a><a class="go" data-file="resume" data-dl>Download Resume<svg class="ar dn"><use href="#dn"/></svg></a></div>
+  </div>
+  <div class="folder ct" style="left:530px;top:192px">
+   <div class="sheet back"><img src="img/certificate-small.webp" alt="" width="1131" height="784"></div><div class="sheet front"><img src="img/certificate-small.webp" alt="" width="1131" height="784"></div><div class="pocket"></div>
+   <div class="act" style="left:21px"><a class="go" data-file="certificate">View Certificate</a><a class="go" data-file="certificate" data-dl>Download Certificate<svg class="ar dn"><use href="#dn"/></svg></a></div>
+  </div>
+  <a class="me" href="#home" aria-label="Back to top" title="Back to top"><img src="img/figure.webp" alt="" width="398" height="1152"></a>
+  <div class="links">
+   <a class="go" href="mailto:debojitsarkarms@gmail.com" data-say="debojitsarkarms@gmail.com">Email<svg class="ar rt"><use href="#rt"/></svg></a>
+   <a class="go" href="https://www.linkedin.com/in/debojit-sarkar-productdevelopment" target="_blank" rel="noopener">LinkedIn<svg class="ar rt"><use href="#rt"/></svg></a>
+   <a class="go" href="https://www.behance.net/debojitsarkar7" target="_blank" rel="noopener">Behance<svg class="ar rt"><use href="#rt"/></svg></a>
+  </div>
+  <p class="ty">Thank you</p>
+  <p class="bye">HAVE A GREAT DAY</p>
+ </div>
+</section>
+
+<!-- ============ Typing and jiggle ============ -->
+<style>
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lead .todo{visibility:hidden}
+.lead .caret{display:inline-block;width:0;height:20px;margin-bottom:-4px;box-shadow:0 0 0 .8px #6b3f6b;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+/* --j is how far a piece jiggles, --d is its wait */
+.wait{opacity:0}
+.rise{animation:rise 1.25s var(--d,0s) both}
+@keyframes rise{
+ 0%{opacity:0;translate:0 110px;rotate:0deg;animation-timing-function:cubic-bezier(.2,.7,.3,1)}
+ 42%{opacity:1;translate:0 -10px;rotate:calc(var(--j)*-1)}
+ 56%{translate:0 4px;rotate:var(--j)}
+ 69%{translate:0 -2px;rotate:calc(var(--j)*-.6)}
+ 81%{translate:0 0;rotate:calc(var(--j)*.35)}
+ 91%{rotate:calc(var(--j)*-.15)}
+ 100%{opacity:1;translate:0 0;rotate:0deg}}
+@media print{.wait{opacity:1}}
+</style>
+
+<!-- ============ Case study and journey viewer, message ============ -->
+<style>
+#view{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#fff;overflow-y:auto;overscroll-behavior:contain}
+#view[open]{animation:up .45s var(--ease)}@keyframes up{from{transform:translateY(40px);opacity:0}}
+#back{position:sticky;z-index:1;top:16px;margin:16px 0 16px 24px;height:50px;padding:0 20px 0 16px;gap:12px;border-radius:8px;background:var(--panel);box-shadow:2px 2px 2px rgba(0,0,0,.25);display:flex;width:max-content;align-items:center}
+#back svg{transform:rotate(180deg)}#back:hover{background:var(--night);color:#fff}
+#pages img{width:100%;max-width:1440px;height:auto;margin:0 auto}
+#pages.sheetview{padding:0 24px 24px}#pages.sheetview img{width:auto;max-width:100%;max-height:calc(100dvh - 114px)}
+#pages.paperview{min-height:calc(100dvh - 82px);padding:24px 16px 48px;background:var(--panel)}#pages.paperview img{max-width:900px;box-shadow:0 6px 24px -8px rgba(0,0,0,.35)}#pages.paperview img+img{margin-top:24px}
+#say{position:fixed;z-index:9;left:50%;bottom:32px;transform:translate(-50%,20px);max-width:calc(100vw - 32px);padding:13px 20px;border-radius:8px;background:var(--night);color:#fff;font-size:16px;opacity:0;visibility:hidden;transition:.3s var(--ease);box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+#say.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* Tablets: between the phone and desktop frames the fixed stage does not fit, so the same pieces stack */
+@media (min-width:601px) and (max-width:1087px){
+ .screen{height:auto;padding:48px 24px}.stage{width:auto;max-width:720px;height:auto;display:flex;flex-direction:column;gap:24px}
+ .stage>*{position:relative;inset:auto!important}.stage>.sr{position:absolute}
+ h1,h2{font-size:52px;line-height:60px}.more{align-self:flex-end}
+ #home nav{flex-wrap:wrap;gap:8px 28px}#home nav a{min-height:44px}
+ #home .panel{display:none}#home .iam,#home .lead{width:auto}.tag{order:0}
+ #home .face{width:100%;height:auto;background:linear-gradient(transparent 17%,var(--panel) 17%);border-radius:18px}#home .face img{width:100%;height:auto}
+ .social,.cta{flex-wrap:wrap}
+ .bio{display:none}.words{width:auto;background:var(--panel);border-radius:18px;padding:28px}.comic{align-self:center;max-width:100%}
+ .glimpse{align-self:flex-start;min-height:44px}.lbl{margin-bottom:-12px}.ticker{width:100%}
+ .card{align-self:center;max-width:100%}
+ .medi{width:100%;max-width:715px;background-size:715px 356px;background-position:center}
+ .medi h3{left:24px;top:24px}.medi em{left:auto;right:24px;top:24px}.medi p{left:24px;right:24px;top:56px;width:auto}
+ .folder{align-self:center;width:100%;max-width:510px;height:337px}.pocket{width:100%}
+ .act{left:16px!important;right:16px;top:auto!important;bottom:18px;flex-wrap:wrap}
+ #resume{padding-bottom:0}footer{inset:auto 0 0;height:380px}
+ #resume .links{color:#fff;order:9;margin:24px 0 32px;flex-wrap:wrap;gap:12px 28px}
+ #resume .me{align-self:flex-start}.ty{position:absolute!important;inset:auto 0 110px auto!important;font-size:72px;line-height:84px}.bye{position:absolute!important;inset:auto 0 84px auto!important}
+}
+/* ============ Phones: 402 x 874 frame, 64 top and 16 side margins ============
+   Spacing is written as gaps between pieces, so taller text on narrow phones pushes the rest down.
+   Cards and folders scale with the screen width. */
+@media (max-width:600px){
+ .screen{height:auto;padding:0 16px}
+ .stage{width:auto;height:auto;display:flex;flex-direction:column;align-items:center}
+ .stage>*{position:relative;inset:auto!important}.stage>.sr{position:absolute}
+ h1,h2{margin-top:51px;font-size:56px;line-height:70px}
+ .more{font-size:12px;line-height:16px;gap:12px;color:#4c4c4c}.more .ar{width:9px;height:9px}
+ .more::after,#home nav a::after,.glimpse::after{content:"";position:absolute;inset:-14px -10px}
+
+ #home{min-height:874px}#home .panel,#home .iam{display:none}
+ #home nav{margin-top:8.5px;gap:22px;font-size:14px;line-height:18px}#home nav a{position:relative;gap:5px}#home nav .ar{width:8px;height:8px}#home .ar,.glimpse .ar{stroke-width:1.7}
+ .lead{width:100%;margin-top:37.5px;font-size:16px;line-height:20px;text-align:justify}.lead,.lead span,.lead b{color:#a6a6a6}.lead .caret{height:17px;margin-bottom:-3px}
+ #home .face{width:100%;height:auto;aspect-ratio:370/313;margin-top:25.5px;border-radius:0 0 18px 18px}
+ #home .face::before{content:"";position:absolute;inset:32.9% 0 0;border-radius:18px;background:var(--panel)}
+ #home .face img{position:absolute;left:-6.75%;top:0;width:116%;height:auto}
+ .face{order:1}.social{order:2;width:100%;height:0;padding:0 16px 0 4px;gap:22px;z-index:1;align-items:center;top:calc((100vw - 32px)*-.6555)!important}
+ .social a:nth-child(3){margin-left:auto}.social a:nth-child(4){margin-left:10px;padding:0!important}
+ .social a{position:relative}.social a::after{content:"";position:absolute;inset:-8px}
+ .social svg{width:auto;height:32px}.social svg.d{display:none}.social svg.m{display:block;height:22px}
+ .tag{order:3;margin-top:9.500px;font-size:14px;line-height:18px;color:var(--mute)}
+ .cta{order:4;margin-top:35px;flex-direction:column;align-items:center;gap:12px}
+ .cta a{height:46px;padding:0 18px 0 16px;gap:14px;font-size:14px}.cta .ar{width:10px;height:10px;rotate:90deg}
+ #home .more{order:5;margin:35px 0 13px}
+
+ #about .more{display:none}
+ .words{order:1;width:100%;margin-top:12px;padding:0 21px 0 22px;text-align:justify}
+ .glimpse{order:2;margin-top:44px;gap:15px;color:var(--soft)}.glimpse .ar{width:14px;height:14px;color:#1e1e1e;rotate:90deg}
+ .bio{order:3;width:100%;height:497px;margin-top:21px}
+ .comic{order:4;margin-top:-457px;max-width:100%}.comic img{max-width:100%;height:auto}
+ .lbl,.tools{align-self:flex-start}
+ #l-tools{order:5;margin-top:66px}.tools{order:6;margin-top:10px;gap:14px;left:0!important}.tools img{height:54px}
+ .lbl:not(#l-tools){order:7;margin-top:37px}
+ .ticker{order:8;width:100%;height:54px;margin:11px 0 64px;font-size:18px;line-height:54px;letter-spacing:.02em}
+
+ .card{--r:370/190;width:100%;height:auto;aspect-ratio:var(--r);margin-top:18px;border-radius:12px;container-type:inline-size}
+ h2+.card{margin-top:7px}
+ .card>*{--u:calc(100cqw/370)}.card h3,.card em{font-size:calc(12*var(--u));line-height:calc(16*var(--u))}
+ .card p,.fab p{font-size:calc(12*var(--u));line-height:calc(14*var(--u))}
+ .medi{background-image:url(img/m-medifalcon.webp)}
+ .medi h3{left:calc(50*var(--u));top:calc(14.500*var(--u))}.medi em{left:auto;right:calc(46.500*var(--u));top:calc(14.500*var(--u))}
+ .medi p{left:calc(50*var(--u));top:calc(35*var(--u));width:calc(280*var(--u));font-size:calc(11*var(--u))}
+ .study{background-image:url(img/m-study.webp),linear-gradient(90deg,#ffa9a9,#ffc9c9 50%,#ffe9e9)}
+ .study h3{left:calc(23*var(--u));top:calc(32.500*var(--u))}.study p{left:calc(23*var(--u));top:calc(54*var(--u));width:calc(182*var(--u));font-size:calc(11*var(--u))}.study em{left:calc(23*var(--u));top:calc(157.500*var(--u))}
+ .dash{background-image:url(img/m-dashboard.webp)}
+ .fab{--r:370/187;background-image:url(img/m-fabriq.webp)}
+ .fab h3{left:calc(30*var(--u));top:calc(17.500*var(--u))}.fab em{left:auto;right:calc(44*var(--u));top:calc(17.500*var(--u))}
+ .fab p{left:calc(30*var(--u));top:calc(39*var(--u));width:calc(300*var(--u));line-height:calc(15*var(--u))}.fab br{display:none}
+ #projects .more{margin:82px 0 8px}
+
+ #resume h2{margin-top:54px;font-size:46px;line-height:58px}
+ #resume .stage{padding-bottom:459px}
+ .folder{align-self:flex-start;margin:calc(11px/var(--k,.7255)) 0 0;zoom:var(--k,.7255)}
+ .folder.ct{margin-top:calc(28.500px/var(--k,.7255))}
+ .act a{letter-spacing:.008em}
+ .cv .act{left:55px!important;top:254px}.ct .act{left:23px!important;top:248px;gap:16px}
+ footer{inset:auto 0 0;height:195px}
+ #resume .me,#resume .links,.ty,.bye{position:absolute}
+ #resume .me{left:-5px!important;bottom:13px!important;width:125px}.me img{width:125px;height:362px}
+ #resume .links{right:11px!important;bottom:213px!important;flex-direction:column;align-items:flex-end;gap:28px}
+ .ty{right:31px!important;bottom:110px!important;font-size:46.500px;line-height:54px}
+ .bye{right:33px!important;bottom:94px!important;font-size:14px;line-height:18px}
+
+ #journey-book header{width:calc(100% - 32px)}#journey-book h2{margin-top:0}
+}
+/* very small phones: keep the icons clear of the portrait and the long heading on one line */
+@media (max-width:600px){#back{top:10px;margin:10px 0 10px 16px;height:44px;padding:0 16px 0 12px;font-size:16px}}
+@media (max-width:374px){
+ .social{padding:0 8px 0 0;gap:8px}.social svg{height:26px}.social svg.m{height:18px}.social a:nth-child(4){margin-left:4px}
+ #resume h2{font-size:40px;line-height:52px}.comic{width:84%}.bio{height:440px}.comic{margin-top:-405px}#l-tools{margin-top:calc(432px - (100vw - 32px)*1.1625)}
+}
+</style>
+<dialog id="view"><button id="back"><svg class="ar rt"><use href="#rt"/></svg>Back</button><div id="pages"></div></dialog>
+<!-- ============ My journey: the comic book page ============ -->
+<style>
+#journey-book{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#fff;overflow:hidden}
+#journey-book[open]{display:flex;flex-direction:column;align-items:center;animation:up .45s var(--ease)}
+#journey-book header{display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(1040px,100% - 48px);padding-top:clamp(8px,(100dvh - 760px)*.32,84px)}
+#journey-book header a{gap:9px;min-height:44px}#journey-book header .ar{transform:rotate(180deg)}#journey-book header a:hover .ar{transform:rotate(180deg) translateX(4px)}
+.desk{flex:1;min-height:0;width:100%;margin-top:16px;container-type:size;display:grid;place-items:center}
+#leaves{--h:min(100cqh,(100cqw - 172px)*.774);--w:calc(var(--h)*.646);position:relative;width:calc(var(--w)*2);height:var(--h);perspective:4200px;cursor:pointer;transition:transform .9s ease-in-out;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#leaves.shut{transform:translateX(-25%)}
+.leaf,#thanks{position:absolute;right:0;top:0;width:var(--w);height:100%}
+.leaf{transform-origin:0 50%;transform-style:preserve-3d;transition:transform .9s ease-in-out,z-index 0s .45s}
+.leaf.over{transform:rotateY(-180deg)}
+.pg,#thanks{overflow:hidden;background:#f8efde;border-radius:2px 8px 8px 2px;box-shadow:0 10px 28px -8px rgba(0,0,0,.35)}
+.pg{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.pg img{width:100%;height:100%}
+.pg.back{transform:rotateY(180deg);border-radius:8px 2px 2px 8px}
+/* soft shade where the pages meet the spine */
+.pg::after,#thanks::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,.06) 4%,transparent 11%)}
+.pg.back::after{transform:scaleX(-1)}
+#thanks{z-index:0;display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--soft);cursor:default;container-type:inline-size}
+#thanks h3{margin-top:15cqw;font:400 clamp(56px,21cqw,104px)/1.1 Italianno,cursive}
+#thanks p{padding:0 24px;font-size:16px;line-height:20px}
+#thanks a{position:relative;z-index:1;height:50px;margin-top:24px;padding:0 20px;gap:14px;border-radius:12px;background:#fff;color:#000;box-shadow:2px 2px 2px rgba(0,0,0,.25);transition:background .25s,color .25s}#thanks a:hover{background:var(--night);color:#fff}
+#thanks svg.scribble{flex:1;min-height:0;width:86%;margin:18px 0 22px;fill:none;stroke:#404040;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.scribble .hue{stroke:none}.scribble text{font:30px Italianno,cursive;fill:#404040;stroke:none}
+.scribble g{--s:0s}.scribble .ln{stroke-dasharray:1 1.1}
+#thanks:not([inert]) .scribble .ln{animation:ink .9s calc(var(--s) + .5s) ease-in-out backwards}
+#thanks:not([inert]) .scribble :is(text,.hue){animation:show .5s calc(var(--s) + .9s) backwards}
+@keyframes ink{0%{stroke-dashoffset:1.05;opacity:0}5%{opacity:1}100%{stroke-dashoffset:0}}@keyframes show{from{opacity:0}}
+.turner{display:flex;align-items:center;justify-content:center;gap:20px;height:64px;font-size:16px;color:var(--soft)}
+#counter{min-width:150px;text-align:center}
+.turner #zoomtip{width:100%;height:auto;padding:2px 0;background:none;color:var(--mute);text-decoration:underline;text-underline-offset:3px}.turner #zoomtip:hover{background:none;color:#000}
+.turner button{display:grid;place-items:center;width:50px;height:50px;border-radius:8px;background:var(--panel);color:#000;transition:background .25s,color .25s,opacity .25s}
+.turner button .ar{width:16px;height:16px}#prev .ar{transform:rotate(180deg)}
+#prev:hover .ar{transform:rotate(180deg) translateX(3px)}
+.turner button:not(:disabled,#zoomtip):hover{background:var(--night);color:#fff}.turner button:disabled{opacity:.35;cursor:default}
+@media (min-width:1000px) and (min-aspect-ratio:1/1){#prev,#next{position:absolute;top:50%}#prev{left:max(24px,50vw - 594px)}#next{right:max(24px,50vw - 594px)}}
+@media not all and (min-width:1000px) and (min-aspect-ratio:1/1){#leaves{--h:min(100cqh,100cqw*1.548);width:var(--w);touch-action:pan-y pinch-zoom;cursor:zoom-in}#leaves.shut{transform:none}
+ #journey-book header{padding-top:8px}#journey-book header h2{font-size:40px;line-height:48px}.desk{margin-top:8px}
+ /* a double tap makes the page bigger than the screen; drag to move around it */
+ .desk.zoom{display:block;place-items:start;overflow:auto;overscroll-behavior:contain}.desk.zoom #leaves{--h:calc(100cqw*1.548*1.9);touch-action:pan-x pan-y pinch-zoom;cursor:zoom-out}}
+#zoomtip{display:block;font-size:13px;line-height:16px}@media (min-width:1000px) and (min-aspect-ratio:1/1){#zoomtip{display:none}}
+</style>
+<dialog id="journey-book" aria-labelledby="h-journey">
+ <header><h2 id="h-journey">My journey</h2><a class="go" href="#about" data-leave><svg class="ar"><use href="#rt"/></svg>About me</a></header>
+ <div class="desk"><div id="leaves"><div id="thanks"><h3>Thank you</h3><p>for reading my journey so far.</p><a class="go" href="#about" data-leave>Back to About me<svg class="ar rt"><use href="#rt"/></svg></a><svg class="scribble" viewBox="-9 0 400 350" aria-hidden="true">
+<g style="--s:0s"><path class="hue" d="M129 124 170 122 169 143 130 142Z" fill="#6197ff" opacity=".45"/><path class="ln" pathLength="1" d="M22 34C70 31 130 35 178 32C180 70 177 112 179 150C130 153 70 149 21 152C23 112 20 72 22 32"/><path class="ln" pathLength="1" d="M22 52C75 50 130 54 178 51"/><path class="ln" pathLength="1" d="M32 42h.5M41 42h.5M50 42h.5"/><path class="ln" pathLength="1" d="M34 64C52 63 72 65 90 63C91 80 89 96 90 112C72 113 52 111 34 113C35 96 33 80 34 63"/><path class="ln" pathLength="1" d="M35 65 89 111"/><path class="ln" pathLength="1" d="M89 65 36 111"/><path class="ln" pathLength="1" d="M102 68C122 66 145 69 165 67"/><path class="ln" pathLength="1" d="M102 82C120 81 140 83 156 81"/><path class="ln" pathLength="1" d="M102 96C115 95 130 97 146 95"/><path class="ln" pathLength="1" d="M34 126C60 125 90 127 118 125"/><path class="ln" pathLength="1" d="M34 138C54 137 72 139 92 137"/><path class="ln" pathLength="1" d="M128 122C142 121 156 122 167 121C169 128 168 134 167 140C154 141 140 140 128 140C126 134 127 128 128 121"/></g>
+<g style="--s:0.5s"><path class="ln" pathLength="1" d="M190 82C208 60 226 60 230 76C233 90 214 92 218 78C224 62 246 66 262 80"/><path class="ln" pathLength="1" d="M251 80 263 81 260 69"/></g>
+<g style="--s:0.8s"><path class="hue" d="M288 53 351 52 352 89 289 90Z" fill="#ffd257" opacity=".5"/><path class="ln" pathLength="1" d="M282 26C302 23 330 24 350 26C358 27 360 32 360 40C359 80 361 122 359 160C358 168 354 171 346 171C326 173 304 172 286 171C278 170 275 166 275 158C276 120 273 80 275 38C275 30 277 27 284 26"/><path class="ln" pathLength="1" d="M307 35C314 34 321 36 328 35"/><path class="ln" pathLength="1" d="M286 50C306 48 328 51 348 49C349 62 348 74 349 86C328 88 306 86 286 87C287 74 285 62 286 49"/><path class="ln" pathLength="1" d="M289 84C298 70 305 64 311 73C318 60 327 58 346 83"/><path class="ln" pathLength="1" d="M287 99C306 98 320 100 336 98"/><path class="ln" pathLength="1" d="M287 110C302 109 312 111 324 109"/><path class="ln" pathLength="1" d="M287 124C294 123 300 124 306 123C307 130 306 136 306 142C300 143 293 142 287 143C288 136 286 130 287 123"/><path class="ln" pathLength="1" d="M318 124C330 123 340 125 348 123"/><path class="ln" pathLength="1" d="M318 135C326 134 334 136 342 135"/><path class="ln" pathLength="1" d="M310 160C314 159 320 160 324 159"/></g>
+<g style="--s:1.1s"><path class="hue" d="M157 131 160 166 168 159 175 172 182 168 175 155 186 153Z" fill="#fff"/><path class="ln" pathLength="1" d="M157 131C158 143 159 155 160 166L168 159 175 172 182 168 175 155 186 153C176 146 166 138 157 131"/><path class="ln" pathLength="1" d="M146 156 139 161M150 166 145 173"/></g>
+<g style="--s:1.4s"><text x="22" y="226">sketch</text><text x="118" y="226">test</text><text x="188" y="226">repeat</text></g>
+<g style="--s:1.6s"><path class="ln" pathLength="1" d="M82 218C90 216 98 219 108 217"/><path class="ln" pathLength="1" d="M101 211 109 217 102 224"/><path class="ln" pathLength="1" d="M153 218C161 216 168 219 178 217"/><path class="ln" pathLength="1" d="M171 211 179 217 172 224"/><path class="ln" pathLength="1" d="M214 236C196 258 78 262 46 238"/><path class="ln" pathLength="1" d="M47 250 45 237 58 240"/></g>
+<g style="--s:2s"><path class="hue" d="M284 202 354 199 357 257 340 274 285 276Z" fill="#ffd257" opacity=".55"/><path class="ln" pathLength="1" d="M282 200C306 197 330 200 352 197C354 220 353 240 355 256C349 262 344 267 338 272C318 274 300 272 283 274C284 250 280 224 282 199"/><path class="ln" pathLength="1" d="M355 256C348 255 342 256 338 257C339 262 338 267 338 272"/><path class="ln" pathLength="1" d="M318 214C334 213 342 224 341 236C340 249 330 256 318 256C304 256 296 246 296 235C296 223 305 214 319 214"/><path class="ln" pathLength="1" d="M311 229v5M326 229v5"/><path class="ln" pathLength="1" d="M307 241C313 249 324 249 330 240"/></g>
+<g style="--s:2.3s"><path class="hue" d="M52 318C50 308 40 304 40 291C40 277 51 269 62 270C75 270 84 279 83 292C82 304 73 308 72 318Z" fill="#ffd257" opacity=".6"/><path class="ln" pathLength="1" d="M52 318C50 308 40 304 40 291C40 277 51 269 62 270C75 270 84 279 83 292C82 304 73 308 72 318C65 319 58 319 52 318"/><path class="ln" pathLength="1" d="M53 326C60 325 66 327 72 325M56 333C61 332 65 334 69 332"/><path class="ln" pathLength="1" d="M55 293C58 287 60 300 63 292C66 286 67 299 70 292"/><path class="ln" pathLength="1" d="M62 260v-8M35 270l-6-6M90 270l6-6M30 292h-8M94 292h8"/></g>
+<g style="--s:2.6s"><path class="hue" d="M239 302 286 288 290 303 244 318Z" fill="#6197ff" opacity=".45"/><path class="ln" pathLength="1" d="M122 322C138 300 146 336 160 318C172 302 180 334 196 317C208 304 214 330 232 318"/><path class="ln" pathLength="1" d="M232 318 238 301 294 284 299 299 243 317 232 318"/><path class="ln" pathLength="1" d="M238 301 243 317M285 287 290 302"/><path class="ln" pathLength="1" d="M240 309 296 291"/></g>
+</svg></div></div></div>
+ <div class="turner"><button id="prev" aria-label="Previous page"><svg class="ar"><use href="#rt"/></svg></button><span id="counter"><span id="count" aria-live="polite"></span><button id="zoomtip" type="button">Double-tap to zoom</button></span><button id="next" aria-label="Next page"><svg class="ar rt"><use href="#rt"/></svg></button></div>
+</dialog>
+<div id="say" role="status"></div>
+
+<script>
+{
+/* ===== EDIT HERE =====
+   FILES: put your PDFs in a "files" folder beside this page, then write the path, e.g. 'files/resume.pdf'. Empty = "coming soon".
+   CASES: each case study is a stack of images. To add one, put its images in img/ and list them the same way.
+   JOURNEY: the comic, cover first. Put new pages in img/ and add a line. Keep an even number of pages so the thank-you lands on the right. */
+const FILES={resume:'files/Debojit-Sarkar-Resume.pdf',certificate:'files/Debojit-Sarkar-UI-UX-Certificate.pdf'};
+/* VIEWS: a picture of the document for the View button: title, then its pages as image, width, height. Without one, View opens the PDF in a new tab. */
+const VIEWS={
+ resume:['Resume of Debojit Sarkar',[['img/resume-1.webp',1656,2339],['img/resume-2.webp',1656,2339]],'paperview'],
+ certificate:['Certificate of completion, Tutedude UI/UX course, 20 July 2026',[['img/certificate.webp',2400,1664]],'sheetview']
+};
+const slices=(name,n,w,h,last)=>Array.from({length:n},(_,i)=>['img/'+name+'-'+String(i+1).padStart(2,'0')+'.webp',w,i===n-1?last:h]);
+const CASES={
+ 'case-medifalcon':{t:'Medifalcon Diagnostics',p:slices('medi',9,1920,2400,2036)},
+ 'case-fabriq':{t:'Fabriq',p:slices('fabriq',11,1920,2400,1706)},
+ 'case-study-monster':{t:'Study Monster',p:slices('study',16,1920,2400,48)},
+ 'case-dashboard':{t:'Dashboard',p:slices('dash',5,3000,2500,1197)}
+};
+const JOURNEY=[
+ ['img/journey-0.webp','Cover. Didn’t know the word for it: from Bomdila’s hills and agroforestry fields to customer queues, and finally UI/UX.'],
+ ['img/journey-1.webp','Dancing on the school stage in Bomdila in the 1990s, then building science models with dad after moving to Itanagar at seven.'],
+ ['img/journey-2.webp','Struggling through the board exams while dreaming of architecture, then B.Sc. Agriculture at The Neotia University, designing for hostel fests and college events.'],
+ ['img/journey-3.webp','A first job with an NGO in rural Madhya Pradesh, on agroforestry, organic farming and community health camps, then working from home in customer support, learning how users behave and where products cause them pain.'],
+ ['img/journey-4.webp','Discovering UI/UX through a software engineer friend’s office crush, then researching the role with friends cheering the leap.'],
+ ['img/journey-5.webp','Quitting the job and committing to UX with a laptop and a roadmap. End of volume 1, to be continued in volume 2.']
+];
+
+/* phones: the two folders are drawn at 510 wide and scaled to the screen */
+const fit=()=>document.documentElement.style.setProperty('--k',((document.documentElement.clientWidth-32)/510).toFixed(4));fit();addEventListener('resize',fit);
+
+const $=s=>document.querySelector(s),view=$('#view'),pages=$('#pages'),say=$('#say');
+let timer,pushed=false,place=0;
+const tell=m=>{say.textContent=m;say.classList.add('on');clearTimeout(timer);timer=setTimeout(()=>say.classList.remove('on'),3200)};
+const show=(title,list,cls)=>{
+ pages.className=cls||'';view.setAttribute('aria-label',title);
+ pages.replaceChildren(...list.map(([src,w,h],i)=>{const m=new Image(w,h);m.loading=i<2?'eager':'lazy';m.alt=title+(list.length>1?', part '+(i+1)+' of '+list.length:'');m.src=src;return m}));
+ if(!view.open)view.showModal();view.scrollTop=0;document.documentElement.style.overflow='hidden'};
+const route=()=>{if(location.hash==='#journey')return openBook();if(book.open)book.close();const c=CASES[location.hash.slice(1)];if(c&&c.p.length)show(c.t+' case study',c.p);else if(view.open)view.close();else if(place){const y=place;place=0;requestAnimationFrame(()=>scrollTo({top:y,behavior:'instant'}))}};
+
+/* The comic book. Wide screens show two pages, narrow ones show one. A leaf is a sheet with a front and a back */
+const book=$('#journey-book'),pagesEl=$('#leaves'),wide=matchMedia('(min-width:1000px) and (min-aspect-ratio:1/1)');
+let at=0,leaves=[],sheets=1;
+const desk=$('.desk'),tip=$('#zoomtip'),zoomed=()=>desk.classList.contains('zoom');
+/* zoom in on the point that was tapped (x and y run from 0 to 1 across the page) */
+const zoom=(on,x=.5,y=.25)=>{desk.classList.toggle('zoom',on);tip.textContent=on?'Double-tap to zoom out':'Double-tap to zoom';
+ desk.scrollLeft=on?x*pagesEl.offsetWidth-desk.clientWidth/2:0;desk.scrollTop=on?y*pagesEl.offsetHeight-desk.clientHeight/2:0;
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches)pagesEl.animate([{transform:'scale('+(on?.55:1.5)+')',transformOrigin:x*100+'% '+y*100+'%'},{transform:'none',transformOrigin:x*100+'% '+y*100+'%'}],{duration:280,easing:'cubic-bezier(.2,.8,.2,1)'})};
+tip.addEventListener('click',()=>zoom(!zoomed()));
+const face=(n,side)=>{const f=document.createElement('div'),m=new Image(1086,1681);f.className='pg '+side;m.src=JOURNEY[n][0];m.alt=JOURNEY[n][1];m.draggable=false;f.append(m);return f};
+const build=()=>{const two=wide.matches,page=at*sheets;sheets=two?2:1;
+ pagesEl.querySelectorAll('.leaf').forEach(l=>l.remove());leaves=[];
+ for(let n=0;n<JOURNEY.length;n+=sheets){const l=document.createElement('div');l.className='leaf';l.append(face(n,'front'));if(two&&JOURNEY[n+1])l.append(face(n+1,'back'));pagesEl.append(l);leaves.push(l)}
+ at=Math.min(leaves.length,Math.ceil(page/sheets));turn(0)};
+const turn=d=>{
+ if(at+d>leaves.length)return leaveBook();
+ at=Math.max(0,at+d);const end=at===leaves.length;
+ /* a new page starts at its top left; the thank-you page is never zoomed */
+ if(zoomed()){if(end)zoom(false);else if(d)desk.scrollTo(0,0)}tip.style.visibility=end?'hidden':'';
+ leaves.forEach((l,i)=>{const over=i<at;l.classList.toggle('over',over);l.style.zIndex=over?i+1:leaves.length-i+1;
+  /* only the pages on show are read out */
+  l.children[0].setAttribute('aria-hidden',i!==at);if(l.children[1])l.children[1].setAttribute('aria-hidden',i!==at-1)});
+ pagesEl.classList.toggle('shut',at===0&&sheets===2);
+ $('#thanks').inert=!end;$('#prev').disabled=at===0;$('#next').setAttribute('aria-label',end?'Back to About me':'Next page');
+ const last=JOURNEY.length-1;
+ $('#count').textContent=at===0?'Cover':sheets===2?(end?'Page '+last+' of '+last:'Pages '+(at*2-1)+' and '+at*2+' of '+last):end?'The end':'Page '+at+' of '+last};
+const openBook=()=>{if(book.open)return;at=0;desk.classList.remove('zoom');tip.textContent='Double-tap to zoom';build();book.showModal();document.documentElement.style.overflow='hidden';$('#next').focus({preventScroll:true})};
+const leaveBook=()=>{place=0;pushed=false;history.replaceState(null,'','#about');book.close();$('#about').scrollIntoView({behavior:'instant'})};
+$('#next').addEventListener('click',()=>turn(1));$('#prev').addEventListener('click',()=>turn(-1));
+book.querySelectorAll('[data-leave]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();leaveBook()}));
+book.addEventListener('cancel',e=>{e.preventDefault();leaveBook()});
+book.addEventListener('close',()=>{document.documentElement.style.overflow=''});
+book.addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&at<leaves.length)turn(1);else if(e.key==='ArrowLeft')turn(-1)});
+/* tap the right half of the book to go on and the left half to go back, or swipe */
+let sx=null,tap={t:-1e4,x:0,y:0};
+pagesEl.addEventListener('pointerdown',e=>{sx=e.clientX});
+pagesEl.addEventListener('click',e=>{const go=e.clientX-(sx??e.clientX),r=pagesEl.getBoundingClientRect();sx=null;
+ if(sheets===1&&Math.abs(go)<=40){
+  /* phones: two quick taps on the same spot zoom in or out, one tap does nothing */
+  const two=e.timeStamp-tap.t<350&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)<40;
+  tap=two?{t:-1e4,x:0,y:0}:{t:e.timeStamp,x:e.clientX,y:e.clientY};
+  if(two&&at<leaves.length)zoom(!zoomed(),(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);return}
+ if(zoomed())return;
+ const d=Math.abs(go)>40?(go<0?1:-1):e.clientX>r.left+r.width*(at===0&&sheets===2?0:.5)?1:-1;
+ if(d<0||at<leaves.length)turn(d)});
+pagesEl.addEventListener('touchend',e=>{if(zoomed())return;const go=e.changedTouches[0].clientX-(sx??e.changedTouches[0].clientX);if(Math.abs(go)>40){e.preventDefault();sx=null;if(go>0||at<leaves.length)turn(go<0?1:-1)}});
+wide.addEventListener('change',()=>{desk.classList.remove('zoom');if(book.open)build()});
+
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a,button');if(!a)return;
+ const id=(a.getAttribute('href')||'').slice(1),c=CASES[id];
+ if(c){if(c.p.length){pushed=true;place=scrollY}else{e.preventDefault();tell(c.t+' case study is coming soon')}}
+ if(id==='journey'){pushed=true;place=scrollY}
+ if(a.dataset.say)tell(a.dataset.say);
+ if(a.dataset.file&&!FILES[a.dataset.file])tell((a.dataset.file==='resume'?'Resume':'Certificate')+' PDF is coming soon');
+});
+const asButton=a=>{a.tabIndex=0;a.setAttribute('role','button');a.style.cursor='pointer';a.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();a.click()}})};
+document.querySelectorAll('[data-file]').forEach(a=>{const f=FILES[a.dataset.file],v=VIEWS[a.dataset.file];
+ if(!f)return asButton(a);
+ if('dl' in a.dataset){a.href=f;a.download='';
+  /* inside Claude a plain download link is blocked, so the file is handed over through Claude instead */
+  if(window.claude?.use)a.addEventListener('click',async e=>{e.preventDefault();
+   try{const d=await claude.use('downloads');if(!d)return tell('Downloads are not available in this view');
+    const res=await fetch(f);if(!res.ok)throw 0;await d.save({filename:f.split('/').pop(),data:await res.blob()})}
+   catch(err){tell('The download did not go through. Please try again')}})}
+ else if(v){asButton(a);a.addEventListener('click',()=>show(v[0],v[1],v[2]))}
+ else{a.href=f;a.target='_blank';a.rel='noopener'}});
+$('#back').addEventListener('click',()=>view.close());
+view.addEventListener('close',()=>{document.documentElement.style.overflow='';pages.replaceChildren();
+ if(CASES[location.hash.slice(1)]){if(pushed)history.back();else{history.replaceState(null,'','#projects');$('#projects').scrollIntoView({behavior:'instant'})}}
+ else if(pushed&&place){const y=place;place=0;requestAnimationFrame(()=>scrollTo({top:y,behavior:'instant'}))}
+ pushed=false});
+addEventListener('hashchange',route);route();
+
+/* ===== Motion: typing on the home page, jiggle on the screens below. Plays once per visit =====
+   TYPE_MS = milliseconds per letter. JIGGLE = tilt in degrees for each piece. */
+const TYPE_MS=26,JIGGLE={'.comic':5,'.card':2.2,'.folder':2,'h2':2.5,'.tools':4,'.ty':3,'.bio':.5,'.words':.5,'.ticker':.6};
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ /* typing: the untyped part stays in place but invisible, so no line ever jumps */
+ const lead=$('.lead'),copy=document.createElement('p');copy.className='sr';copy.textContent=lead.textContent;lead.after(copy);lead.setAttribute('aria-hidden','true');
+ const caret=document.createElement('i');caret.className='caret';
+ const walk=document.createTreeWalker(lead,NodeFilter.SHOW_TEXT),bits=[];
+ while(walk.nextNode())bits.push(walk.currentNode);
+ const parts=bits.map(n=>{const text=n.data,todo=document.createElement('i');todo.className='todo';todo.style.fontStyle='normal';todo.textContent=text;n.data='';n.after(todo);return{n,text,todo}});
+ const total=parts.reduce((a,b)=>a+b.text.length,0);let from=0,last=-1;
+ const type=t=>{from=from||t;const k=Math.min(total,Math.floor((t-from)/TYPE_MS));
+  if(k!==last){last=k;let left=k,at=null;
+   for(const b of parts){const c=Math.max(0,Math.min(left,b.text.length));left-=b.text.length;
+    if(b.n.data.length!==c){b.n.data=b.text.slice(0,c);b.todo.textContent=b.text.slice(c)}
+    if(!at&&c<b.text.length)at=b}
+   (at||parts[parts.length-1]).todo.before(caret)}
+  if(k<total)requestAnimationFrame(type);else setTimeout(()=>caret.remove(),2500)};
+ document.fonts.ready.then(()=>setTimeout(()=>requestAnimationFrame(type),500));
+
+ /* jiggle: pieces that come into view together follow one another */
+ const seen=new IntersectionObserver(list=>{let n=0;
+  list.filter(e=>e.isIntersecting).forEach(({target:el})=>{seen.unobserve(el);
+   el.style.setProperty('--d',(n++*.09).toFixed(2)+'s');el.classList.replace('wait','rise');
+   el.addEventListener('animationend',e=>{if(e.target===el&&e.animationName==='rise')el.classList.remove('rise')})})},{threshold:.12});
+ document.querySelectorAll('#about .stage>*,#projects .stage>*,#resume .stage>*:not(.me)').forEach(el=>{
+  const key=Object.keys(JIGGLE).find(k=>el.matches(k));el.style.setProperty('--j',(key?JIGGLE[key]:1.5)+'deg');
+  el.classList.add('wait');seen.observe(el)});
+}
+}
+</script>
+</body>
+</html>
